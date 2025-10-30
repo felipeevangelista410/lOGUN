@@ -7,11 +7,11 @@ body {
 
 .container {
   width: 30%;
-  background-color: #8d7f6c;
+  background-color: #f05b5b;
   margin: 8% auto;
   border-radius: 25px;
   padding: 40px 30px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 10px #00000033;
 }
 
 .container h1 {
@@ -108,13 +108,9 @@ body {
   }
 }
 
-@media (max-width: 600px) {
-  .container {
-    width: 90%;
-    padding: 25px;
-  }
+
 
   .btn {
     width: 80%;
   }
-}
+

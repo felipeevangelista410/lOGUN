@@ -2,26 +2,27 @@ import React from "react";
 import apple from './assets/apple.png';
 import face from './assets/face.png';
 import gooogle from './assets/gooogle.png';
+import github from './assets/github.png';
 import { Link } from "react-router-dom";
 import "./App.css";
 
 function App() {
   return (
     <div className="principal">
-      <h1>Faça Login</h1>
+      <h1>Entrar</h1>
 
       <label className="usuario">Usuário / E-mail</label>
       <input
         type="text"
         className="input"
-        placeholder="Digite seu e-mail ou usuário"
+        
       />
 
       <label className="senha">Senha</label>
       <input
         type="password"
         className="input"
-        placeholder="Digite sua senha"
+        
       />
 
       <div className="extras">
@@ -38,7 +39,7 @@ function App() {
       <div className="social">
         <img className="icone" src={apple} alt="Apple" />
         <img className="icone" src={gooogle} alt="Google" />
-        <img className="icone" src={face} alt="Facebook" />
+        <img className="icone" src={github} alt="Facebook" />
       </div>
 
       <p className="cadastro">
